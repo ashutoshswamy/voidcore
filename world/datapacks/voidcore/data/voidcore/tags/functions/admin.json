@@ -1,0 +1,7 @@
+{
+  "values": [
+    "voidcore:system/setup_spawn",
+    "voidcore:phase/update",
+    "voidcore:system/ui_update"
+  ]
+}

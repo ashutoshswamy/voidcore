@@ -1,0 +1,16 @@
+{
+  "parent": "voidcore:milestones/mine_100",
+  "display": {
+    "icon": { "id": "minecraft:diamond_pickaxe" },
+    "title": "Phase Diver",
+    "description": "Mine 500 core blocks.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "manual": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

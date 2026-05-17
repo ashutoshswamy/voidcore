@@ -1,0 +1,16 @@
+{
+  "parent": "voidcore:milestones/mine_1000",
+  "display": {
+    "icon": { "id": "minecraft:nether_star" },
+    "title": "Mythic Miner",
+    "description": "Mine 2,000 core blocks and enter the mythic endgame.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "manual": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

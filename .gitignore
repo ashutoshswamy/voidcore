@@ -35,7 +35,6 @@ bin/
 *.class
 
 ### Minecraft Runtime ###
-world/
 logs/
 crash-reports/
 run/

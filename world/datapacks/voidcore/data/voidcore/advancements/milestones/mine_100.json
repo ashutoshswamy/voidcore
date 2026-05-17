@@ -1,0 +1,16 @@
+{
+  "parent": "voidcore:root",
+  "display": {
+    "icon": { "id": "minecraft:iron_pickaxe" },
+    "title": "Stone Rhythm",
+    "description": "Mine 100 core blocks.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "manual": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
